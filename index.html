@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>2027 新年快乐｜接住这份喜悦</title>
+  <meta name="description" content="二〇二七，新岁序开。愿你所求皆如愿，所行化坦途。接住这份喜悦，把新年的好彩头传给你想起的人。">
+  <meta name="theme-color" content="#4a0a10">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://528s.github.io/happy-2027/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="2027 新年快乐">
+  <meta property="og:title" content="2027 新年快乐｜接住这份喜悦">
+  <meta property="og:description" content="愿你所求皆如愿，所行化坦途。新岁第一签，等你来抽。">
+  <meta property="og:url" content="https://528s.github.io/happy-2027/">
+  <meta property="og:image" content="https://528s.github.io/happy-2027/assets/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="2027 新年快乐｜朱砂红与鎏金团花的新年祝福封面">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2027 新年快乐｜接住这份喜悦">
+  <meta name="twitter:description" content="愿你所求皆如愿，所行化坦途。新岁第一签，等你来抽。">
+  <meta name="twitter:image" content="https://528s.github.io/happy-2027/assets/og-cover.jpg">
+
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <div class="page-frame" aria-hidden="true"></div>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="masthead">
+    <div class="masthead__brand" aria-label="二〇二七 新岁序开">
+      <span class="masthead__brand-cn">二〇二七</span>
+      <i aria-hidden="true"></i>
+      <span class="masthead__brand-small">新岁序开</span>
+    </div>
+    <div class="masthead__seal" aria-hidden="true">喜</div>
+  </header>
+
+  <main id="main">
+    <!-- 首屏 -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero__rosette" aria-hidden="true">
+        <img src="assets/rosette.svg" alt="" width="640" height="640">
+      </div>
+      <div class="hero__couplet hero__couplet--left" aria-hidden="true">岁岁常欢愉</div>
+      <div class="hero__couplet hero__couplet--right" aria-hidden="true">年年皆胜意</div>
+
+      <div class="hero__inner">
+        <p class="eyebrow"><span>二〇二七</span><b aria-hidden="true">·</b><span>新岁序开</span></p>
+        <div class="hero__year" aria-hidden="true">2027</div>
+        <h1 class="hero__title" id="heroTitle"><span class="sr-only">2027 </span>新年快乐</h1>
+        <p class="hero__wish">万象更新，喜乐如常。<br>愿你的每一年，都比上一年更明亮。</p>
+        <button class="btn btn--gold btn--hero" id="catchJoy" type="button" aria-label="接住这份喜悦，点亮烟花">
+          <svg class="btn__spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c.6 6.2 3.2 8.8 9.4 9.4C15.2 12 12.6 14.6 12 20.8 11.4 14.6 8.8 12 2.6 11.4 8.8 10.8 11.4 8.2 12 2Z" fill="currentColor"/></svg>
+          <span class="btn__label">接住这份喜悦</span>
+        </button>
+      </div>
+
+      <a class="scroll-cue" href="#wish" aria-label="向下浏览，抽取新岁第一签">
+        <span>向下 · 接福</span>
+        <i aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <!-- 抽签 -->
+    <section class="section wish" id="wish" aria-labelledby="wishTitle">
+      <div class="section-head reveal">
+        <p class="kicker">A LUCKY DRAW FOR YOU</p>
+        <h2 class="section-title" id="wishTitle">新岁第一签</h2>
+        <p class="section-copy">新的一年，会是什么样的光景？<br>轻点签纸，抽一句新年的好彩头。</p>
+      </div>
+
+      <div class="fortune-wrap reveal" data-delay="1">
+        <article class="fortune" id="fortune" aria-label="新岁第一签签文">
+          <div class="fortune__top">
+            <span class="fortune__no" id="fortuneNo">第 01 签</span>
+            <span>新岁第一签 · 二〇二七</span>
+          </div>
+          <div class="fortune__main">
+            <p class="fortune__blessing" id="fortuneMain"><span>喜乐如常</span><span>万事胜意</span></p>
+            <div class="fortune__stamp" aria-hidden="true"><b>喜</b><small>上上</small></div>
+          </div>
+          <div class="fortune__rule" aria-hidden="true"><i></i></div>
+          <p class="fortune__note" id="fortuneNote">愿你三餐有味，四季有景；寻常日子里，总有小小的欢喜来敲门。</p>
+          <div class="fortune__foot">
+            <span>愿你所求，皆有回响</span>
+            <span class="fortune__tag" id="fortuneTag">岁岁安康</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="wish__actions reveal" data-delay="2">
+        <button class="btn btn--outline" id="drawWish" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.35 6.35M20 4.5V11h-6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>再抽一签</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 分享 -->
+    <section class="section share" id="share" aria-labelledby="shareTitle">
+      <div class="share__watermark" aria-hidden="true">福</div>
+      <div class="share__inner">
+        <div class="section-head reveal">
+          <p class="kicker">SHARE THE JOY</p>
+          <h2 class="section-title" id="shareTitle">把喜悦，<br class="share__break">传给下一位</h2>
+          <p class="section-copy">好事情，要一起分享才更甜。<br>把这一份新年的喜气，送给你想起的人。</p>
+        </div>
+
+        <div class="share__actions reveal" data-delay="1">
+          <button class="btn btn--gold" id="shareBtn" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.5V4m0 0L7.5 8.5M12 4l4.5 4.5M5 13.5V19h14v-5.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>把喜悦分享给朋友</span>
+          </button>
+          <button class="btn btn--outline" id="posterBtn" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="1" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="15.2" cy="9.4" r="1.4" fill="currentColor"/><path d="M4.5 16.2l4.4-4.4 4 4 2.8-2.8 4.2 4.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>保存新年海报</span>
+          </button>
+        </div>
+        <p class="share__hint reveal" data-delay="2">手机端转发微信好友后，可点击右上角「···」分享到朋友圈</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>2027</strong> · 愿新岁清欢，岁岁平安</p>
+  </footer>
+
+  <!-- 海报弹窗 -->
+  <div class="poster-modal" id="posterModal" role="dialog" aria-modal="true" aria-labelledby="posterTitle" hidden>
+    <div class="poster-modal__backdrop" data-close-poster></div>
+    <div class="poster-modal__panel" role="document">
+      <h2 class="sr-only" id="posterTitle">2027 新年祝福海报</h2>
+      <button class="poster-modal__close" type="button" aria-label="关闭海报" data-close-poster>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <div class="poster-modal__scroll">
+        <img id="posterImage" src="assets/poster.jpg" alt="2027 新年快乐祝福海报，愿你心有繁花，眼有星辰，长按或扫码接住这份喜悦。" width="1080" height="1440" decoding="async">
+      </div>
+      <p class="poster-modal__tip">长按图片保存到相册，或点击下方下载</p>
+      <a class="btn btn--gold poster-modal__download" id="posterDownload" href="assets/poster.jpg" download="2027-新年快乐.jpg">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 19h14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>保存海报</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <noscript>
+    <p class="noscript-note">烟花与海报保存需要开启 JavaScript；当前内容仍可正常浏览。</p>
+  </noscript>
+
+  <script src="vendor/confetti.browser.js" defer></script>
+  <script src="main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" fill="none">
+  <defs>
+    <linearGradient id="gold" x1="70" y1="20" x2="580" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff0c7"/><stop offset=".28" stop-color="#d4a15a"/><stop offset=".52" stop-color="#f4d896"/><stop offset=".78" stop-color="#b47d3b"/><stop offset="1" stop-color="#fae3aa"/>
+    </linearGradient>
+    <g id="l"><path d="M320 16C338 58 342 99 320 128C298 99 302 58 320 16Z"/><path d="M320 32V111" opacity=".6"/><circle cx="320" cy="14" r="2.6" fill="url(#gold)" stroke="none"/></g>
+    <g id="s"><path d="M320 8C332 34 332 58 320 74C308 58 308 34 320 8Z" opacity=".72"/><circle cx="320" cy="80" r="2" fill="url(#gold)" stroke="none" opacity=".8"/></g>
+  </defs>
+  <g stroke="url(#gold)" stroke-width="1.25" stroke-linejoin="round">
+    <circle cx="320" cy="320" r="313" opacity=".85"/>
+    <circle cx="320" cy="320" r="304" stroke-width="2.4" stroke-dasharray="1 10" stroke-linecap="round" opacity=".8"/>
+    <use href="#l" transform="rotate(0 320 320)"/>
+    <use href="#l" transform="rotate(22.5 320 320)"/>
+    <use href="#l" transform="rotate(45 320 320)"/>
+    <use href="#l" transform="rotate(67.5 320 320)"/>
+    <use href="#l" transform="rotate(90 320 320)"/>
+    <use href="#l" transform="rotate(112.5 320 320)"/>
+    <use href="#l" transform="rotate(135 320 320)"/>
+    <use href="#l" transform="rotate(157.5 320 320)"/>
+    <use href="#l" transform="rotate(180 320 320)"/>
+    <use href="#l" transform="rotate(202.5 320 320)"/>
+    <use href="#l" transform="rotate(225 320 320)"/>
+    <use href="#l" transform="rotate(247.5 320 320)"/>
+    <use href="#l" transform="rotate(270 320 320)"/>
+    <use href="#l" transform="rotate(292.5 320 320)"/>
+    <use href="#l" transform="rotate(315 320 320)"/>
+    <use href="#l" transform="rotate(337.5 320 320)"/>
+    <use href="#s" transform="rotate(11.25 320 320)"/>
+    <use href="#s" transform="rotate(33.75 320 320)"/>
+    <use href="#s" transform="rotate(56.25 320 320)"/>
+    <use href="#s" transform="rotate(78.75 320 320)"/>
+    <use href="#s" transform="rotate(101.25 320 320)"/>
+    <use href="#s" transform="rotate(123.75 320 320)"/>
+    <use href="#s" transform="rotate(146.25 320 320)"/>
+    <use href="#s" transform="rotate(168.75 320 320)"/>
+    <use href="#s" transform="rotate(191.25 320 320)"/>
+    <use href="#s" transform="rotate(213.75 320 320)"/>
+    <use href="#s" transform="rotate(236.25 320 320)"/>
+    <use href="#s" transform="rotate(258.75 320 320)"/>
+    <use href="#s" transform="rotate(281.25 320 320)"/>
+    <use href="#s" transform="rotate(303.75 320 320)"/>
+    <use href="#s" transform="rotate(326.25 320 320)"/>
+    <use href="#s" transform="rotate(348.75 320 320)"/>
+    <circle cx="320" cy="320" r="192" opacity=".6"/>
+    <circle cx="320" cy="320" r="202" stroke-width="2" stroke-dasharray="2 13" stroke-linecap="round" opacity=".55"/>
+    <circle cx="320" cy="320" r="180" opacity=".28"/>
+  </g>
+</svg>
